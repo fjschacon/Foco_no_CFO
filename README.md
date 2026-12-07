@@ -47,8 +47,28 @@ A ideia central é simples: **estudar o que cai na prova**. A plataforma cruza o
 - 🃏 **Flashcards** com revisão espaçada.
 - 🏃 **Treino do TAF** (teste físico) com rotina semanal e plano alimentar sugerido por IA.
 - 🎖️ **Gamificação militar.** Patentes, conquistas com raridade (comum, rara, épica, lendária), sequências de estudo e celebrações animadas.
-- 🛠️ **Painel administrativo.** Gerador e editor de aulas com IA, banco de questões com importação de provas em PDF, gestão de concursos, avaliações dos alunos, cupons, planos e cotas de uso de IA.
+- 🛠️ **Área administrativa completa**, com estúdio de conteúdo com IA, banco de questões, provas oficiais e gestão do negócio ([detalhes abaixo](#área-administrativa)).
 - 💳 **Pagamentos integrados**, com plano e permissões decididos sempre no servidor.
+
+## Área administrativa
+
+Por trás da área do aluno há um painel completo para quem produz o conteúdo e administra a plataforma. Tudo protegido por regras no próprio banco de dados: só a conta de admin enxerga estas telas.
+
+- **Gerador e Editor de Aulas.** Gera a aula com IA a partir do plano de estudos do edital e abre um editor em abas: dados gerais e vídeo do YouTube, teoria, questões e flashcards. Na teoria, um chat com a IA altera só o trecho pedido (aprofundar um bloco, inserir imagem, gráfico ou exemplo) e mostra a prévia exatamente como o aluno vai ver. Cada aula guarda o histórico de versões, e há reescrita em lote das aulas no tom de cursinho.
+- **Feedback dos alunos dentro do estúdio.** Nota média por aula, motivos das notas baixas e erros reportados pelos alunos, com aviso de novidades no sininho.
+- **Banco de Questões.** Importação de provas antigas em PDF, com as questões extraídas por IA; criação de questões inéditas com IA, focadas no edital; vínculo das questões às aulas; material de apoio para os simulados. O banco do CFO tem mais de 2.200 questões.
+- **Fontes da IA (RAG).** Lista auditável de sites confiáveis que a IA pode consultar.
+- **Provas oficiais.** Criação da prova com data, duração e sala de espera, sorteio das questões, tema da redação gerado por IA, correção das redações em fila e divulgação do ranking.
+- **Banco de concursos.** A plataforma atende mais de um concurso: cada edital tem matérias, TAF, redação e data prevista da prova.
+- **Painel de desempenho do curso.** Termômetro geral da turma, frequência, fixação e o que melhorar.
+- **Gestão do negócio.** Planos, preços, cupons, alunos, relatos de bugs e cotas de uso da IA.
+
+<table>
+<tr><td width="50%" align="center"><img src="assets/admin/01-gerador-de-aulas.jpg" alt="Gerador e Editor de Aulas" /><br/><sub>Gerador e Editor de Aulas</sub></td><td width="50%" align="center"><img src="assets/admin/02-aulas-por-materia.jpg" alt="Aulas por matéria, com nota dos alunos" /><br/><sub>Aulas por matéria, com nota dos alunos</sub></td></tr>
+<tr><td width="50%" align="center"><img src="assets/admin/03-editor-teoria-com-ia.jpg" alt="Editor da teoria com chat de IA" /><br/><sub>Editor da teoria com chat de IA</sub></td><td width="50%" align="center"><img src="assets/admin/04-editor-questoes.jpg" alt="Questões vinculadas à aula" /><br/><sub>Questões vinculadas à aula</sub></td></tr>
+<tr><td width="50%" align="center"><img src="assets/admin/05-gestao-academica.jpg" alt="Gestão acadêmica do concurso" /><br/><sub>Gestão acadêmica do concurso</sub></td><td width="50%" align="center"><img src="assets/admin/06-nova-prova-oficial.jpg" alt="Criação de prova oficial" /><br/><sub>Criação de prova oficial</sub></td></tr>
+<tr><td width="50%" align="center"><img src="assets/admin/07-banco-de-concursos.jpg" alt="Banco de concursos e editais" /><br/><sub>Banco de concursos e editais</sub></td></tr>
+</table>
 
 ## Destaques técnicos
 
